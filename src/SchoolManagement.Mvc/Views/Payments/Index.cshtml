@@ -1,0 +1,6 @@
+@model IEnumerable<SchoolManagement.Mvc.Models.PaymentRowViewModel>
+@{ ViewData["Title"] = "Paiements"; }
+<h1>Paiements</h1>
+<table class="table"><thead><tr><th>Étudiant</th><th>Classe</th><th>Payé</th><th>Reste</th><th>Date</th></tr></thead><tbody>
+@foreach (var p in Model){<tr><td>@p.StudentName</td><td>@p.ClassName</td><td>@p.Paid.ToString("C")</td><td>@p.Remaining.ToString("C")</td><td>@p.PaidAt.ToShortDateString()</td></tr>}
+</tbody></table>

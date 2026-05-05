@@ -1,0 +1,6 @@
+@model IEnumerable<SchoolManagement.Mvc.Models.StudentRowViewModel>
+@{ ViewData["Title"] = "Étudiants"; }
+<h1>Liste des étudiants</h1>
+<table class="table"><thead><tr><th>ID</th><th>Nom</th><th>Matricule</th><th>Classe</th><th>Parent</th></tr></thead><tbody>
+@foreach (var s in Model){<tr><td>@s.Id</td><td>@s.FullName</td><td>@s.Matricule</td><td>@s.ClassName</td><td>@s.ParentContact</td></tr>}
+</tbody></table>

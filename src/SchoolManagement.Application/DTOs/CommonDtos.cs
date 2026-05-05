@@ -1,0 +1,10 @@
+using SchoolManagement.Domain.Enums;
+namespace SchoolManagement.Application.DTOs;
+public record LoginRequest(string Email, string Password);
+public record LoginResponse(string Token, string Name, string Role);
+public record StudentDto(int Id, string FirstName, string LastName, string Matricule, int ClassId, string ParentContact);
+public record ClassDto(int Id, string Name, string Level, string AcademicYear, decimal Tuition);
+public record AttendanceItemDto(int StudentId, DateOnly Date, AttendanceStatus Status, TimeOnly? ArrivalTime);
+public record PermissionDto(int Id, int StudentId, DateOnly StartDate, DateOnly EndDate, string Reason, PermissionStatus Status);
+public record PaymentDto(int Id, int StudentId, decimal Amount, DateTime PaidAt, string? Reference);
+public record DashboardDto(int TotalStudents, double AttendanceRate, int AbsentToday, decimal TotalPaid, decimal ExpectedTuition, decimal RemainingBalance);

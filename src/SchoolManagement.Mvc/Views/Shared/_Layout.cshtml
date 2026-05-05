@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - School Pro</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+<div class="shell">
+    <aside class="sidebar">
+        <h2>School Pro</h2>
+        <a asp-controller="Home" asp-action="Index">Dashboard</a>
+        <a asp-controller="Students" asp-action="Index">Étudiants</a>
+        <a asp-controller="Attendance" asp-action="Index">Présences</a>
+        <a asp-controller="Payments" asp-action="Index">Paiements</a>
+    </aside>
+    <main class="main">@RenderBody()</main>
+</div>
+</body>
+</html>

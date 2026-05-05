@@ -1,0 +1,9 @@
+@model SchoolManagement.Mvc.Models.DashboardViewModel
+@{ ViewData["Title"] = "Dashboard"; }
+<h1>Dashboard Administrateur</h1>
+<div class="cards">
+    <div class="card"><p>Élèves</p><h2>@Model.TotalStudents</h2></div>
+    <div class="card"><p>Taux présence</p><h2>@Model.AttendanceRate%</h2></div>
+    <div class="card"><p>Absents aujourd'hui</p><h2>@Model.AbsentToday</h2></div>
+    <div class="card"><p>Reste à payer</p><h2>@Model.RemainingBalance.ToString("C")</h2></div>
+</div>
