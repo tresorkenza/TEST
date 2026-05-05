@@ -1,0 +1,2 @@
+-- Run: dotnet ef migrations add InitialCreate --project src/SchoolManagement.Infrastructure --startup-project src/SchoolManagement.API
+-- Run: dotnet ef database update --project src/SchoolManagement.Infrastructure --startup-project src/SchoolManagement.API
